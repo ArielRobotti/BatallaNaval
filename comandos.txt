@@ -1,0 +1,15 @@
+Publicar package
+sui client publish
+Crear partida
+sui client call --module batallanaval --package 0xb6cd01aa1388cef69843c95acdd9e8e0e3a79353c1eac39cd060101b47a4c81d  --function crear_partida
+
+Unirse a una partida
+
+sui client call --module batallanaval --package 0xb6cd01aa1388cef69843c95acdd9e8e0e3a79353c1eac39cd060101b47a4c81d --function unirse_partida --args 0xe284e0c922a710d76f819e6a6b35ad72db4646d813c784b3fa8629b9a05aedf8 --gas-budget 2000000
+
+Colocar barco 
+
+sui client call --module batallanaval --function unirse_partida colocar_barco --package 0xb6cd01aa1388cef69843c95acdd9e8e0e3a79353c1eac39cd060101b47a4c81d --args 0xe284e0c922a710d76f819e6a6b35ad72db4646d813c784b3fa8629b9a05aedf8 28 4 true
+
+Disparar
+
